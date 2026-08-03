@@ -184,7 +184,7 @@
   });
 
   copyBtn.addEventListener("click", function () {
-    var text = "https://faroapi.com";
+    var text = "https://bolg.mohua.us.ci";
     var done = function () {
       endpointText.textContent = "已复制 " + text;
       copyBtn.classList.add("is-copied");
