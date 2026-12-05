@@ -184,7 +184,7 @@
   });
 
   copyBtn.addEventListener("click", function () {
-    var text = "https://bolg.mohua.us.ci";
+    var text = "https://yuanmingren.top";
     var done = function () {
       endpointText.textContent = "已复制 " + text;
       copyBtn.classList.add("is-copied");
